@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Checkout Gateway for IRIS
  * Description: Payment gateway for WooCommerce.
- * Version:     1.5
+ * Version:     1.6
  * Author:      vgdevsolutions
  * Author URI:  https://vgdevsolutions.gr/
  * Text Domain: checkout-gateway-iris
@@ -16,6 +16,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 
+
+require_once __DIR__ . '/inc/vgdev-admin-ui.php';
 /**
  * Submenu κάτω από “VGDEVsolutions”.
  */
